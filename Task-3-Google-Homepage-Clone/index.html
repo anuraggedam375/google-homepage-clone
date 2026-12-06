@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Homepage Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav aria-label="Top navigation">
+      <a href="https://mail.google.com" target="_blank" rel="noopener">Gmail</a>
+      <a href="https://images.google.com" target="_blank" rel="noopener">Images</a>
+      <button class="apps" aria-label="Google apps">▦</button>
+      <button class="sign-in">Sign in</button>
+    </nav>
+  </header>
+
+  <main class="main">
+    <div class="logo" aria-label="Google">
+      <span class="blue">G</span><span class="red">o</span><span class="yellow">o</span><span class="blue">g</span><span class="green">l</span><span class="red">e</span>
+    </div>
+
+    <form class="search-form" action="https://www.google.com/search" method="GET">
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true"></span>
+        <input type="search" name="q" aria-label="Search" autocomplete="off">
+        <span class="mic" aria-hidden="true">🎙</span>
+      </div>
+      <div class="buttons">
+        <button type="submit">Google Search</button>
+        <button type="button" id="lucky">I'm Feeling Lucky</button>
+      </div>
+    </form>
+    <p class="languages">Google offered in: <a href="#">हिन्दी</a> <a href="#">मराठी</a> <a href="#">বাংলা</a> <a href="#">తెలుగు</a> <a href="#">தமிழ்</a></p>
+  </main>
+
+  <footer>
+    <div class="country">India</div>
+    <div class="footer-links">
+      <div>
+        <a href="#">About</a><a href="#">Advertising</a><a href="#">Business</a><a href="#">How Search works</a>
+      </div>
+      <div>
+        <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Settings</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
